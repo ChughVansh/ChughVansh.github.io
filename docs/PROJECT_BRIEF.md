@@ -180,11 +180,11 @@ Entries. Descriptions and tech lists come from the owner's CV. Do not add claims
 1. **Oh Sheet!** Demo: https://music-app-924.pages.dev/
    - Description (approved): A browser app that turns photos and scans of sheet music into editable, playable MusicXML. It handles classical scores and handwritten jazz lead sheets by sending each score to a different model.
    - Tech: Modal (serverless GPU), an LLM, a CNN, and a YOLO plus sequence model for jazz.
-   - Related paper: link to `#oh-sheet` on the Publications page.
+   - Related paper: link to https://ismir2026program.ismir.net/lbd_672.html#paper (the ISMIR program page).
 2. **Whatcha Lookin' For?** Demo: https://whatcha-lookin-for.vercel.app/
    - Description (approved): Type what you want to hear, such as "metal songs with violin", and get matching tracks. An LLM turns the prompt into a database query. Instrument features for 650+ tracks come from source separation and audio analysis.
    - Tech: FastAPI, Groq-hosted LLaMA 3.3 70B, SQLite, Demucs, librosa, BeautifulSoup.
-   - Related paper: link to `#whatcha-lookin-for` on the Publications page.
+   - Related paper: link to https://ismir2025program.ismir.net/lbd_480.html (the ISMIR program page).
 3. **meeting-transcriber.** Source: https://github.com/ChughVansh/meeting-transcriber
    - Description (approved): A FastAPI backend that transcribes in-person meetings. It splits the audio into segments, matches each one to enrolled voice samples to label the speaker, and produces a summary and action items with dates.
    - Tech: Python, FastAPI, Whisper, SpeechBrain, a Groq-hosted LLM. The README shows FastAPI, Whisper, and a Groq API key. SpeechBrain comes from the CV.
@@ -220,7 +220,7 @@ Entries, newest first. The wording is verbatim from the owner's CV. Words like "
 
 The Junior Honors Thesis is not listed here (D-22). For reference, its official title is "Context-Aware Representation Learning for Mix Compatibility Estimation", with no hyphen in "Mix Compatibility".
 
-An id is the `id` attribute of its entry on the Publications page. It makes direct links possible, for example `/publications/#oh-sheet`, and lets a project entry link to its paper. Once an id is public, do not change it.
+An id is the `id` attribute of its entry on the Publications page. It makes direct links possible, for example `/publications/#oh-sheet`. Project entries link to the ISMIR program pages directly, not to these ids. Once an id is public, do not change it.
 
 Ids only have to be unique within a page. The Projects page uses the same names for its own entries (PROJ-5).
 
