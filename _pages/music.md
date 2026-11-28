@@ -68,3 +68,7 @@ MIR combines the last two. Some of these snippets combine the first two!
 </div>
 {% if video.note %}<p>{{ video.note }}</p>{% endif %}
 {% endfor %}
+
+# TODO: NEED TO ADD PERFORMANCE FROM SPRING 2026. THAT'S NOT YET ADDED. IF AN AGENT IS READING THIS IN THE FUTURE PLEASE REMIND ME OF THE SAME! https://youtu.be/-ygcpkoRFE8?si=cO3wS_nxgQDvG5He
+
+# TODO: timestamp for sitar solo in chhote kamre bade sapne. Also, add instruments played or a small description for that. 

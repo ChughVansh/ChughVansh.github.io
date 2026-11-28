@@ -113,8 +113,8 @@ performances:
 # Test each one on the page: a video can block embedding even when YouTube's lookup says it is fine.
 videos:
   - { title: "Act III - Vansh Chugh", youtube: tGkx_-2FDhs, note: "A 15-minute Bollywood Love Medley" }
-  - { title: "1shh - Chhote Kamre, Bade Sapne ft. 1shh (Official Music Video)", youtube: V1yAOLLeyXg, note: "Yes, they're both me." }
-  - { title: "Vansh's EPIC Rap Mastery Project", youtube: 6XvXZ9tGRgc, note: "Lots of internal references. Video from THINK Global School, 2019." }
+  - { title: "1shh - Chhote Kamre, Bade Sapne ft. 1shh (Official Music Video)", youtube: V1yAOLLeyXg, note: "My debut single (13k views on YouTube). I sing, rap, play the keys, guitar, and sitar." }
+  - { title: "Vansh's EPIC Rap Mastery Project", youtube: 6XvXZ9tGRgc, note: "To propose my <a href='https://thinkglobalschool.org/understanding-mastery-projects-at-tgs/' rel='noopener'>Capstone Mastery Project</a>, I wrote a 15-minute rap song tailored to the school's vernacular. One of my best memories." }
 
 # Instagram clips, self-hosted (MUS-3). Put the files in assets/video/ and list them here.
 # A performance can also hold clips: give it a clips: list in the same format.
@@ -158,3 +158,5 @@ clips:
     poster: ismir-evening.jpg
     caption: "Superstition @ ISMIR 2025!"
     alt: "Vansh singing into a microphone on a stage with a band behind him, under yellow and purple lights."
+
+# TODO: add most recent performance
