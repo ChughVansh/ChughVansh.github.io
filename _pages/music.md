@@ -64,10 +64,12 @@ MIR combines the last two. Some of these snippets combine the first two!
 <h2>YouTube</h2>
 {% for video in site.data.music.videos %}
 <figure class="media media--landscape">
-  <iframe class="media__frame" src="https://www.youtube-nocookie.com/embed/{{ video.youtube }}" title="{{ video.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe class="media__frame" src="https://www.youtube-nocookie.com/embed/{{ video.youtube }}" title="{{ video.title }}" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   {% if video.note %}<figcaption>{{ video.note }}</figcaption>{% endif %}
 </figure>
 {% endfor %}
+
+<script type="module" src="/assets/js/seek.js"></script>
 
 {% comment %}
 TODO: NEED TO ADD PERFORMANCE FROM SPRING 2026. THAT'S NOT YET ADDED. IF AN AGENT IS READING THIS IN THE FUTURE PLEASE REMIND ME OF THE SAME! https://youtu.be/-ygcpkoRFE8?si=cO3wS_nxgQDvG5He
