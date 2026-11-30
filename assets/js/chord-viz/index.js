@@ -45,6 +45,9 @@ export function mountChordViz(root, options = {}) {
   section.className = 'viz';
   const heading = document.createElement('h2');
   heading.textContent = 'Visualize your favorite triad!';
+  const legend = document.createElement('p');
+  legend.className = 'viz__legend';
+  legend.append('Harmony = simpler patterns', document.createElement('br'), 'Dissonance = messier patterns');
 
   const keyboard = document.createElement('div');
   keyboard.className = 'viz__keyboard';
@@ -77,7 +80,7 @@ export function mountChordViz(root, options = {}) {
   canvas.setAttribute('role', 'img');
   setCanvasLabel(null);
 
-  section.append(heading, keyboard, canvas);
+  section.append(heading, legend, keyboard, canvas);
   root.replaceChildren(section);
 
   // ---- Note state
