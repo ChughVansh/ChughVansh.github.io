@@ -24,7 +24,8 @@ description: "Vansh Chugh's papers, thesis, projects, code, and music, with all 
 </ul>
 
 <h2>Music</h2>
-<p>On my <a href="/music/">music page</a>, you can explore <a href="/music/#medley">15-minute pieces</a> and 1-minute clips of me <a href="/music/#singing">singing</a>, <a href="/music/#rap">rapping</a> while playing the <a href="/music/#harmonium">harmonium</a>, <a href="/music/#sitar">sitar</a>, <a href="/music/#tabla">tabla</a>, <a href="/music/#guitar">guitar</a>, and <a href="/music/#keys">keys</a>, or even <a href="/music/#switching">switching between them</a>. You can also watch my <a href="/music/#performances">live performances of songs you've probably heard</a>, like <a href="https://www.youtube.com/watch?v=nAUERSQGUJg&amp;t=957s" rel="noopener">Superstition</a> (Stevie Wonder), <a href="https://www.youtube.com/watch?v=qQHboLsLl4g&amp;t=1326s" rel="noopener">Lovely Day</a> (Bill Withers), etc.</p>
+<p>On my <a href="/music/">music page</a>, you can explore <a href="/music/#medley">15-minute pieces</a> and 1-minute clips of me <a href="/music/#singing">singing</a>, <a href="/music/#rap">rapping</a> while playing the <a href="/music/#harmonium">harmonium</a>, <a href="/music/#sitar">sitar</a>, <a href="/music/#tabla">tabla</a>, <a href="/music/#guitar">guitar</a>, and <a href="/music/#keys">keys</a>, or even <a href="/music/#switching">switching between them</a>. You can also watch my <a href="/music/#performances">live performances of songs you've probably heard</a>, like <a href="/music/#superstition">Superstition</a> (Stevie Wonder), <a href="/music/#keys">Lovely Day</a> (Bill Withers), etc.</p>
+<p>Ever wondered what a tritone looks like? <a href="/#chord-viz">Find out here</a>.</p>
 <ul>
   <li><a href="https://youtu.be/tGkx_-2FDhs" rel="noopener">A 15-minute Bollywood love medley</a></li>
   <li><a href="https://www.youtube.com/watch?v=V1yAOLLeyXg" rel="noopener">My debut single (both of them are me)</a></li>

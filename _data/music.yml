@@ -22,38 +22,39 @@
 performances:
   - title: "Love JCQ"
     anchor: keys
-    role: "Keyboard and vocals"
+    role: "Vocals, Keys"
     venue: "Smokin' Willies BBQ - Barbecue Restaurant & Event Venue, Galesburg IL"
     year: "April 2026"
-    note: "Love JCQ is the band. Video from the Knox College Music Department."
+    note: "Love JCQ is the band."
     # Embedding is blocked for this video (the player says "This video is unavailable"),
     # so it links out instead. If the channel turns embedding on, use youtube: qQHboLsLl4g.
     link: "https://www.youtube.com/watch?v=qQHboLsLl4g"
     link_label: "Watch on YouTube"
     # start is minutes:seconds in the video. Leave it out to link to the beginning.
     setlist:
-      - { title: "Proud Mary", artist: "Tina Turner", year: 1993, start: "0:00" }
-      - { title: "Don't Let Me Down", artist: "The Beatles", year: 1970, start: "5:11" }
-      - { title: "If I Get High", artist: "Nothing But Thieves", year: 2015, start: "8:30" }
-      - { title: "Late Nights & Heartbreak", artist: "Hannah Williams & The Affirmations", year: 2016, start: "12:12" }
-      - { title: "Forget You", artist: "CeeLo Green", year: 2010, start: "16:48" }
-      - { title: "Lovely Day", artist: "Bill Withers", year: 1977, start: "22:06" }
-      - { title: "Can't Take My Eyes Off You", artist: "Frankie Valli", year: 1967, start: "26:09" }
+      - { title: "Proud Mary", artist: "Tina Turner", year: 1993, start: "0:00", role: "Keys, Harmony" }
+      - { title: "Don't Let Me Down", artist: "The Beatles", year: 1970, start: "5:11", role: "Vocals, Keys" }
+      - { title: "If I Get High", artist: "Nothing But Thieves", year: 2015, start: "8:30", role: "Vocals" }
+      - { title: "Late Nights & Heartbreak", artist: "Hannah Williams & The Affirmations", year: 2016, start: "12:12", role: "Keys" }
+      - { title: "Forget You", artist: "CeeLo Green", year: 2010, start: "16:48", role: "Vocals" }
+      - { title: "Lovely Day", artist: "Bill Withers", year: 1977, start: "22:06", role: "Vocals, Keys" }
+      - { title: "Can't Take My Eyes Off You", artist: "Frankie Valli", year: 1967, start: "26:09", role: "Vocals" }
 
   - title: "Love MCQ"
-    role: "Keyboard and vocals"
+    anchor: superstition
+    role: "Vocals, Keys"
     venue: "Smokin' Willies BBQ - Barbecue Restaurant & Event Venue, Galesburg IL"
     year: "November 2025"
-    note: "Video from the Knox College Music Department."
+    note: "Love MCQ is the band."
     link: "https://www.youtube.com/watch?v=nAUERSQGUJg"
     link_label: "Watch on YouTube"
     setlist:
-      - { title: "Leave the Door Open", artist: "Silk Sonic (Bruno Mars, Anderson .Paak)", year: 2021, start: "0:00" }
-      - { title: "Cowboy Nudes", artist: "Geese", year: 2023, start: "3:11" }
-      - { title: "Movin' Out (Anthony's Song)", artist: "Billy Joel", year: 1977, start: "6:34" }
-      - { title: "Dark Necessities", artist: "Red Hot Chili Peppers", year: 2016, start: "11:06" }
-      - { title: "Superstition", artist: "Stevie Wonder", year: 1972, start: "15:57" }
-      - { title: "Dreams", artist: "Fleetwood Mac", year: 1977, start: "20:08" }
+      - { title: "Leave the Door Open", artist: "Silk Sonic (Bruno Mars, Anderson .Paak)", year: 2021, start: "0:00", role: "Vocals, Keys" }
+      - { title: "Cowboy Nudes", artist: "Geese", year: 2023, start: "3:11", role: "Vocals" }
+      - { title: "Movin' Out (Anthony's Song)", artist: "Billy Joel", year: 1977, start: "6:34", role: "Keys" }
+      - { title: "Dark Necessities", artist: "Red Hot Chili Peppers", year: 2016, start: "11:06", role: "Keys, Harmony" }
+      - { title: "Superstition", artist: "Stevie Wonder", year: 1972, start: "15:57", role: "Vocals" }
+      - { title: "Dreams", artist: "Fleetwood Mac", year: 1977, start: "20:08", role: "Keys" }
 
   - title: "Chamak"
     composer: "Reena Esmail"
@@ -82,33 +83,33 @@ performances:
         alt: "A dancer in a red costume performing on a purple-lit stage while a tabla player sits at the side."
 
   - title: "Bush Administration"
-    role: "Keyboard and vocals"
+    role: "Vocals, Keys"
     venue: "Galesburg Community Arts Center"
     year: "November 2024"
-    note: "Bush Administration is the band. The audio is faulty until 12:00 in the video. Video from the Knox College Music Department."
+    note: "Bush Administration is the band. The audio is faulty until 12:00 in the video."
     # Embedding is blocked for this video, so it links out instead.
     link: "https://www.youtube.com/watch?v=8_PRAxXw9Ew"
     link_label: "Watch on YouTube"
     setlist:
-      - { title: "I Will Survive", artist: "Gloria Gaynor", year: 1978, start: "0:00", role: "Keyboard" }
-      - { title: "Waves", artist: "Melt", year: 2020, start: "5:20", role: "Keyboard" }
+      - { title: "I Will Survive", artist: "Gloria Gaynor", year: 1978, start: "0:00", role: "Keys" }
+      - { title: "Waves", artist: "Melt", year: 2020, start: "5:20", role: "Keys" }
       - { title: "Redbone", artist: "Childish Gambino", year: 2016, start: "9:38", role: "Vocals" }
       - { title: "Come Down", artist: "Anderson .Paak", year: 2016, start: "15:50", role: "Vocals" }
 
   - title: "SMILF"
     venue: "Gizmo Restaurant, Galesburg, IL"
-    role: "Keyboard, and vocals on two songs"
+    role: "Vocals, Keys"
     year: "May 2024"
-    note: "Video from the Knox College Music Department. Its title on YouTube is \"SMILF - Knox Rocks Sp 24\"."
+    note: "SMILF is the band."
     # Embedding is blocked for this video, so it links out instead.
     link: "https://www.youtube.com/watch?v=oOhhZu3uW0A"
     link_label: "Watch on YouTube"
     setlist:
-      - { title: "Dance the Night", artist: "Dua Lipa", year: 2023, start: "0:00", role: "Keyboard" }
-      - { title: "Let's Stay Together", artist: "Al Green", year: 1972, start: "4:47", role: "Keyboard" }
+      - { title: "Dance the Night", artist: "Dua Lipa", year: 2023, start: "0:00", role: "Keys" }
+      - { title: "Let's Stay Together", artist: "Al Green", year: 1972, start: "4:47", role: "Keys" }
       - { title: "Peg", artist: "Steely Dan", year: 1977, start: "10:30", role: "Vocals" }
-      - { title: "Juice", artist: "Lizzo", year: 2019, start: "15:15", role: "Keyboard" }
-      - { title: "Everybody Wants to Rule the World (Lettuce's version, 2019)", artist: "Tears for Fears", start: "20:19", role: "Keyboard" }
+      - { title: "Juice", artist: "Lizzo", year: 2019, start: "15:15", role: "Keys" }
+      - { title: "Everybody Wants to Rule the World (Lettuce's version, 2019)", artist: "Tears for Fears", start: "20:19", role: "Keys" }
       - { title: "Another Star", artist: "Stevie Wonder", year: 1976, start: "26:38", role: "Vocals" }
 
 # YouTube videos that play on the page. The id is the part after v= in the URL.
