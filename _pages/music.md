@@ -27,7 +27,7 @@ MIR combines the last two. Some of these snippets combine the first two!
 <article class="entry"{% if piece.anchor %} id="{{ piece.anchor }}"{% endif %}>
   <h3 class="entry__title">{{ piece.title }}</h3>
   <p class="entry__meta">{% if piece.composer %}By {{ piece.composer }}. {% endif %}{% if piece.event %}Part of {{ piece.event }}. {% endif %}{% if piece.group %}With the {{ piece.group }}. {% endif %}{% if piece.venue %}{{ piece.venue }}. {% endif %}{% if piece.year %}{{ piece.year }}.{% endif %}</p>
-  {% if piece.role %}<p class="entry__meta">({{ piece.role }})</p>{% endif %}
+  {% if piece.role %}<p class="entry__meta">Role: {{ piece.role }}.</p>{% endif %}
   {% if piece.note %}<p>{{ piece.note }}</p>{% endif %}
   {% if piece.setlist %}
   <ol class="setlist">
@@ -37,7 +37,7 @@ MIR combines the last two. Some of these snippets combine the first two!
       {% assign seconds = parts[0] | times: 60 | plus: parts[1] %}
     {% endif %}
     <li>
-      {% if piece.link %}<a href="{{ piece.link }}{% if song.start %}&amp;t={{ seconds }}s{% endif %}" rel="noopener">{{ song.title }}</a>{% else %}{{ song.title }}{% endif %}{% if song.artist %}, {{ song.artist }}{% endif %}{% if song.role %} ({{ song.role }}){% endif %}{% if song.start %}{% endif %}
+      {% if piece.link %}<a href="{{ piece.link }}{% if song.start %}&amp;t={{ seconds }}s{% endif %}" rel="noopener">{{ song.title }}</a>{% else %}{{ song.title }}{% endif %}{% if song.artist %}, {{ song.artist }}{% endif %}{% if song.role %} ({{ song.role }}){% endif %}.{% if song.start %}{% endif %}
     </li>
     {% endfor %}
   </ol>
