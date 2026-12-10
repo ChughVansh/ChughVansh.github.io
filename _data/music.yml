@@ -2,6 +2,7 @@
 
 # Select Performances, in the order shown. Every field except title is optional.
 #   title:         name of the piece
+#   anchor:        lets other pages link here, as /music/#anchor (also works on clips and videos)
 #   composer:      who wrote it
 #   event:         the concert or event it was part of
 #   group:         the group you performed with
@@ -20,6 +21,7 @@
 #   link, link_label: a page about the event or the piece
 performances:
   - title: "Love JCQ"
+    anchor: keys
     role: "Keyboard and vocals"
     venue: "Smokin' Willies BBQ - Barbecue Restaurant & Event Venue, Galesburg IL"
     year: "April 2026"
@@ -65,6 +67,7 @@ performances:
     # TODO(asset): a recording of this performance, if there is one.
 
   - title: "Jugalbandi"
+    anchor: tabla
     group: "Terpsichore Dance Collective"
     role: "Tabla accompanist for a dance piece"
     year: "February 2025"
@@ -112,9 +115,9 @@ performances:
 # note (optional) is the caption shown under the video.
 # Test each one on the page: a video can block embedding even when YouTube's lookup says it is fine.
 videos:
-  - { title: "Act III - Vansh Chugh", youtube: tGkx_-2FDhs, note: "A 15-minute Bollywood Love Medley" }
-  - { title: "1shh - Chhote Kamre, Bade Sapne ft. 1shh (Official Music Video)", youtube: V1yAOLLeyXg, note: "My debut single (13k views on YouTube). I sing, rap, play the keys, guitar, and <a href='https://www.youtube.com/watch?v=V1yAOLLeyXg&t=230s' data-seek='230' rel='noopener'>sitar</a>." }
-  - { title: "Vansh's EPIC Rap Mastery Project", youtube: 6XvXZ9tGRgc, note: "To propose my <a href='https://thinkglobalschool.org/understanding-mastery-projects-at-tgs/' rel='noopener'>Capstone Mastery Project</a>, I wrote a 15-minute rap song tailored to the school's vernacular. One of my best memories." }
+  - { title: "Act III - Vansh Chugh", youtube: tGkx_-2FDhs, anchor: medley, note: "A 15-minute Bollywood Love Medley" }
+  - { title: "1shh - Chhote Kamre, Bade Sapne ft. 1shh (Official Music Video)", youtube: V1yAOLLeyXg, anchor: sitar, note: "My debut single (13k views on YouTube). I sing, rap, play the keys, guitar, and <a href='https://www.youtube.com/watch?v=V1yAOLLeyXg&t=230s' data-seek='230' rel='noopener'>sitar</a>." }
+  - { title: "Vansh's EPIC Rap Mastery Project", youtube: 6XvXZ9tGRgc, anchor: rap, note: "To propose my <a href='https://thinkglobalschool.org/understanding-mastery-projects-at-tgs/' rel='noopener'>Capstone Mastery Project</a>, I wrote a 15-minute rap song tailored to the school's vernacular. One of my best memories." }
 
 # Instagram clips, self-hosted (MUS-3). Put the files in assets/video/ and list them here.
 # A performance can also hold clips: give it a clips: list in the same format.
@@ -130,6 +133,7 @@ videos:
 #     alt: "..."
 clips:
   - file: kal-chaudhavi-ki-raat-thi.mp4
+    anchor: switching
     poster: kal-chaudhavi-ki-raat-thi.jpg
     caption: "I promise you I'm trying to move on!"
     instruments: "Tabla, Guitar, Harmonium"
@@ -140,11 +144,13 @@ clips:
     instruments: "Piano"
     alt: "Vansh sitting at a piano. The lyrics and their English interpretation appear as text on the screen."
   - file: chaudhavin-ka-chaand.mp4
+    anchor: harmonium
     poster: chaudhavin-ka-chaand.jpg
     caption: "How to respond appropriately when your partner asks you, \"Honey, how do I look?\""
     instruments: "Harmonium, Tabla"
     alt: "Vansh singing, sitting on the floor. The lyrics and their English translation appear as text on the screen."
   - file: khud-se.mp4
+    anchor: guitar
     poster: khud-se.jpg
     caption: "I hope you show the same kindness and grace to yourself that you show others"
     instruments: "Guitar"

@@ -8,7 +8,7 @@ Hello!!
 
 I'm Vansh Chugh. I am currently a fourth-year undergraduate student at Knox College, where I am majoring in Data Science and minoring in Mathematics and Popular Music Studies. Because of my experiences as a self-taught artist, I enjoy developing and democratizing technologies that assist musicians. My works span audio effects representation learning, real-time human–AI music co-creation, prompt-based music recommendation systems, deployed optical music recognition web apps, and democratization of MIR research.
 
-**I am currently applying to PhD programs for Fall 2027.**
+**I am currently applying to PhD programs for Fall 2027.** Reviewing my application? [Here are all the links in one place](/for-reviewers/).
 
 I really enjoy telling stories through my music, especially ones that are catered to a specific audience (more on the music page!). I have composed and performed several [15+ minute performance pieces](https://youtu.be/tGkx_-2FDhs). I have also released some music under a pseudonym. My [best performing single](https://www.youtube.com/watch?v=V1yAOLLeyXg) reached over 10k+ views in a week! More performances and snippets across instruments and venues can be found on the [Music page](/music/). Enjoy!
 

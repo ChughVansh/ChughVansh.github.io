@@ -14,7 +14,7 @@ In no particular order,
 
 MIR combines the last two. Some of these snippets combine the first two!
 
-<h2>Some singing snippets</h2>
+<h2 id="singing">Some singing snippets</h2>
 <p>Some stories from <a href="https://www.instagram.com/_.vansh_chugh._/" rel="noopener">my account</a>. Feel free to check the highlights for similar content!</p>
 <div class="clips">
   {% for clip in site.data.music.clips %}{% include clip.html clip=clip %}{% endfor %}
@@ -22,9 +22,9 @@ MIR combines the last two. Some of these snippets combine the first two!
 <p><a class="button" href="https://www.instagram.com/_.vansh_chugh._/" rel="noopener">See more on Instagram</a></p>
 
 {% if site.data.music.performances.size > 0 %}
-<h2>Select Performances</h2>
+<h2 id="performances">Select Performances</h2>
 {% for piece in site.data.music.performances %}
-<article class="entry">
+<article class="entry"{% if piece.anchor %} id="{{ piece.anchor }}"{% endif %}>
   <h3 class="entry__title">{{ piece.title }}</h3>
   <p class="entry__meta">{% if piece.composer %}By {{ piece.composer }}. {% endif %}{% if piece.event %}Part of {{ piece.event }}. {% endif %}{% if piece.group %}With the {{ piece.group }}. {% endif %}{% if piece.venue %}{{ piece.venue }}. {% endif %}{% if piece.year %}{{ piece.year }}.{% endif %}</p>
   {% if piece.role %}<p class="entry__meta">Role: {{ piece.role }}.</p>{% endif %}
@@ -63,7 +63,7 @@ MIR combines the last two. Some of these snippets combine the first two!
 
 <h2>YouTube</h2>
 {% for video in site.data.music.videos %}
-<figure class="media media--landscape">
+<figure class="media media--landscape"{% if video.anchor %} id="{{ video.anchor }}"{% endif %}>
   <iframe class="media__frame" src="https://www.youtube-nocookie.com/embed/{{ video.youtube }}" title="{{ video.title }}" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   {% if video.note %}<figcaption>{{ video.note }}</figcaption>{% endif %}
 </figure>
