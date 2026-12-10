@@ -1,10 +1,10 @@
 ---
 layout: single
-permalink: /for-reviewers/
+permalink: /reviewers/
 title: "For Application Reviewers"
 description: "Vansh Chugh's papers, thesis, projects, code, and music, with all the links in one place."
 ---
-<p>Thank you for reviewing my application! I'm applying to PhD programs for Fall 2027. Here are all the important links in one place.</p>
+<p>Thank you for reviewing my application! I'm applying to graduate programs for Fall 2027. Here are all the important links in one place.</p>
 
 <p><a href="/files/cv.pdf">CV</a> · <a href="mailto:{{ site.author.email }}">Email</a> · <a href="https://github.com/{{ site.author.github }}" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" rel="noopener">LinkedIn</a></p>
 
